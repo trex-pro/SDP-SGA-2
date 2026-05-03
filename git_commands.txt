@@ -1,0 +1,79 @@
+ 1037  git init
+ --- This initializes a local git repository.
+
+ 1038  git status
+ --- git status shows the status of the files in the repository i.e staged and unstaged files.
+
+ 1039  clear
+ --- This clears the terminal screen.
+
+ 1041  git add .
+ --- This adds all the files in the current directory to the staging area.
+
+ 1043  git commit -m "added two html files"
+ --- This commits the changes in the staging area to the local repository with the given commit message.
+
+ 1047  git add .
+ 1048  git commit -m "updated index.html"
+ 1049  git init
+ 1050  git status
+ 1051  git add .
+ 1052  git commit -m "added two html files"
+ 1053  git status
+ 1054  git added git status
+ 1055  git status
+ 1056  git add .
+ 1057  git commit -m "updated index.html"
+
+ 1058  git branch feature
+ --- This command creates a new branch named "feature".
+
+ 1059  git checkout feature
+ --- This command switches the working branch from "main" to "feature".
+
+ 1062  git add .
+ 1063  git commit -m "added contact details to about.html"
+ 1064  git log
+ 1065  clear
+ 1066  git checkout main
+ --- This command switches the working branch from "feature" to "main".
+
+ 1067  git merge feature
+ --- This command merges the changes in the feature branch to the main branch.
+
+ 1070  touch .gitignore
+ --- This command creates a new file named ".gitignore".
+
+ 1071  touch feature.log
+ --- This command creates a new file named "feature.log".
+
+ 1072  mkdir temp
+ --- This command creates a new directory named "temp".
+
+ 1075  git add .gitignore
+ --- This command adds the .gitignore file to the staging area.
+
+ 1078  git add .
+ --- This command adds all the files in the current directory to the staging area.
+
+ 1079  git commit -m "added a line to about.html"
+ --- This command commits the changes in the staging area to the local repository with the given commit message.
+
+ 1085  git status
+ 1086  git add .
+ 1087  git commit -m "added a line to about.html"
+ 1088  git log
+ 1089  clear
+ 1090  git revert HEAD
+ --- This command reverts the last commit.
+
+ 1091  git status
+ 1092  git log
+ 1093  git remote add origin git@github.com:trex-pro/SDP-SGA-2.git
+ --- This command adds a remote origin to the local repository.
+
+ 1094  git branch -M main
+ --- This command renames the current branch to "main".
+
+ 1095  git push -u origin main
+ --- This command pushes the changes in the local repository to the remote repository.
