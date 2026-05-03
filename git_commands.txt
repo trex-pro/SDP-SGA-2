@@ -1,24 +1,15 @@
- 1037  git init
+ 1049  git init
  --- This initializes a local git repository.
 
- 1038  git status
+ 1050  git status
  --- git status shows the status of the files in the repository i.e staged and unstaged files.
 
- 1039  clear
- --- This clears the terminal screen.
-
- 1041  git add .
+ 1051  git add .
  --- This adds all the files in the current directory to the staging area.
 
- 1043  git commit -m "added two html files"
- --- This commits the changes in the staging area to the local repository with the given commit message.
-
- 1047  git add .
- 1048  git commit -m "updated index.html"
- 1049  git init
- 1050  git status
- 1051  git add .
  1052  git commit -m "added two html files"
+--- This commits the changes in the staging area to the local repository with the given commit message.
+
  1053  git status
  1054  git added git status
  1055  git status
@@ -57,8 +48,6 @@
  --- This command adds all the files in the current directory to the staging area.
 
  1079  git commit -m "added a line to about.html"
- --- This command commits the changes in the staging area to the local repository with the given commit message.
-
  1085  git status
  1086  git add .
  1087  git commit -m "added a line to about.html"
